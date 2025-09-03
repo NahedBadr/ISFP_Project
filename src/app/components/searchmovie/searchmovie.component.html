@@ -1,0 +1,159 @@
+<form [formGroup]="movieForm" (ngSubmit)="getMovie()">
+  <div class="input-group mb-3">
+    <!-- <input
+      type="text"
+      formControlName="title"
+      class="form-control"
+      placeholder="Enter movie title..."
+    /> -->
+    <input
+      type="text"
+      formControlName="title"
+      class="form-control"
+      [placeholder]="'SEARCH_MOVIE.TITLE' | translate"
+    />
+
+    <input
+      type="text"
+      formControlName="year"
+      class="form-control"
+      [placeholder]="'SEARCH_MOVIE.YEAR' | translate"
+    />
+    <!-- <select formControlName="plot" class="form-select">
+      <option value="short">Short Plot</option>
+      <option value="full">Full Plot</option>
+    </select>
+    <button class="btn btn-primary" type="submit">Search</button> -->
+    <select formControlName="plot" class="form-select">
+      <option value="short">{{ 'SEARCH_MOVIE.SHORT_PLOT' | translate }}</option>
+      <option value="full">{{ 'SEARCH_MOVIE.FULL_PLOT' | translate }}</option>
+    </select>
+    <button class="btn btn-primary" type="submit">{{ 'SEARCH_MOVIE.SEARCH' | translate }}</button>
+  </div>
+</form>
+
+<!-- loading -->
+<div *ngIf="loading$ | async" class="text-info">Loading...</div>
+<div *ngIf="error" class="text-danger">{{ error }}</div>
+
+<div *ngIf="movie">
+  <h3>{{ movie.Title }} Movie</h3>
+  <img [src]="movie.Poster" alt="poster" width="200" class="mb-3" />
+
+  <h3>Description</h3>
+
+  <table class="table table-bordered table-striped">
+    <tbody>
+      <tr>
+        <th>Title</th>
+        <td>{{ movie.Title }}</td>
+      </tr>
+      <tr>
+        <th>Year</th>
+        <td>{{ movie.Year }}</td>
+      </tr>
+      <tr>
+        <th>Rated</th>
+        <td>{{ movie.Rated }}</td>
+      </tr>
+      <tr>
+        <th>Released</th>
+        <td>{{ movie.Released }}</td>
+      </tr>
+      <tr>
+        <th>Runtime</th>
+        <td>{{ movie.Runtime }}</td>
+      </tr>
+      <tr>
+        <th>Genre</th>
+        <td>{{ movie.Genre }}</td>
+      </tr>
+      <tr>
+        <th>Director</th>
+        <td>{{ movie.Director }}</td>
+      </tr>
+      <tr>
+        <th>Writer</th>
+        <td>{{ movie.Writer }}</td>
+      </tr>
+      <tr>
+        <th>Actors</th>
+        <td>{{ movie.Actors }}</td>
+      </tr>
+      <tr>
+        <th>Plot</th>
+        <td>{{ movie.Plot }}</td>
+      </tr>
+      <tr>
+        <th>Language</th>
+        <td>{{ movie.Language }}</td>
+      </tr>
+      <tr>
+        <th>Country</th>
+        <td>{{ movie.Country }}</td>
+      </tr>
+      <tr>
+        <th>Awards</th>
+        <td>{{ movie.Awards }}</td>
+      </tr>
+      <tr>
+        <th>Poster</th>
+        <td>{{ movie.Poster }}</td>
+      </tr>
+      <tr>
+        <th>Metascore</th>
+        <td>{{ movie.Metascore }}</td>
+      </tr>
+      <tr>
+        <th>imdbRating</th>
+        <td>{{ movie.imdbRating }}</td>
+      </tr>
+      <tr>
+        <th>imdbVotes</th>
+        <td>{{ movie.imdbVotes }}</td>
+      </tr>
+      <tr>
+        <th>imdbID</th>
+        <td>{{ movie.imdbID }}</td>
+      </tr>
+      <tr>
+        <th>Type</th>
+        <td>{{ movie.Type }}</td>
+      </tr>
+      <tr>
+        <th>DVD</th>
+        <td>{{ movie.DVD }}</td>
+      </tr>
+      <tr>
+        <th>BoxOffice</th>
+        <td>{{ movie.BoxOffice }}</td>
+      </tr>
+      <tr>
+        <th>Website</th>
+        <td>{{ movie.Website }}</td>
+      </tr>
+      <tr>
+        <th>Response</th>
+        <td>{{ movie.Response }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h5>Ratings</h5>
+  <table class="table table-striped" *ngIf="movie.Ratings?.length">
+    <tbody>
+      <tr>
+        <th>Source</th>
+        <td>{{ movie.Ratings[0]?.Source }}</td>
+        <td>{{ movie.Ratings[1]?.Source }}</td>
+        <td>{{ movie.Ratings[2]?.Source }}</td>
+      </tr>
+      <tr>
+        <th>Value</th>
+        <td>{{ movie.Ratings[0]?.Value }}</td>
+        <td>{{ movie.Ratings[1]?.Value }}</td>
+        <td>{{ movie.Ratings[2]?.Value }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

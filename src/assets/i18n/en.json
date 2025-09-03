@@ -1,0 +1,47 @@
+{
+  "NAV": {
+    "PRODUCTS": "Products",
+    "WELCOME": "Welcome",
+    "WEBSITE": "Website",
+    "USERS": "Users",
+    "LOGIN": "Login",
+    "REGISTER": "Register",
+    "OURINFO": "Our Info",
+    "SEARCH_MOVIE": "Search movie",
+    "TITLE": "Title",
+    "YEAR": "Year",
+    "LOGOUT": "Logout",
+    "LANGUAGE": "Language"
+  },
+  "LOGIN": {
+    "USERNAME": "Username",
+    "PASSWORD": "Password",
+    "EMAIL": "Email",
+    "LOGIN": "Login"
+  },
+  "REGISTER": {
+    "NAME": "Username",
+    "EMAIL": "Email",
+    "PASSWORD": "Password",
+    "CONFIRM_PASSWORD": "Confirm Password",
+    "SUBMIT": "Register"
+  },
+  "PRODUCTS": {
+    "PRODUCT1": "FURNITURE 1",
+    "PRODUCT2": "FURNITURE 2",
+    "PRODUCT3": "FURNITURE 3",
+    "PRODUCT4": "FURNITURE 4",
+    "PRODUCT5": "FURNITURE 5",
+    "PRODUCT6": "FURNITURE 6"
+  },
+  "SEARCH_MOVIE": {
+    "TITLE": "Enter movie title...",
+    "YEAR": "Enter movie year...",
+    "SHORT_PLOT": "Short Plot",
+    "FULL_PLOT": "Full Plot",
+    "SEARCH": "Search"
+  },
+  "USERSLIST": {
+    "SUBMIT": "Users List"
+  }
+}

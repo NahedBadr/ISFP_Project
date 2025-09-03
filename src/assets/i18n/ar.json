@@ -1,0 +1,52 @@
+{
+  "NAV": {
+    "PRODUCTS": "المنتجات",
+    "WELCOME": "مرحبا",
+    "WEBSITE": " الموقع",
+    "USERS": "قائمة المستخدمين",
+    "LOGIN": "تسجيل الدخول",
+    "REGISTER": "إنشاء حساب",
+    "OURINFO": " خدماتنا",
+    "SEARCH_MOVIE": "ابحث عن فيلم",
+    "TITLE": "العنوان",
+    "YEAR": "السنة",
+    "LOGOUT": "تسجيل الخروج",
+    "LANGUAGE": "اللغة"
+  },
+  "LOGIN": {
+    "USERNAME": " ادخل كلمه المستخدم",
+    "PASSWORD": "  ادخل كلمه المرور",
+    "EMAIL": " ادخل البريد الإلكتروني",
+    "LOGIN": "تسجيل الدخول"
+  },
+  "REGISTER": {
+    "NAME": "ادخل الاسم",
+    "EMAIL": "ادخل البريد الإلكتروني",
+    "PASSWORD": "ادخل كلمة المرور",
+    "CONFIRM_PASSWORD": "ادخل تأكيد كلمة المرور",
+    "SUBMIT": "تسجيل",
+    "NAME_REQUIRED": "الاسم مطلوب",
+    "NAME_MINLENGTH": "الاسم يجب أن يكون على الأقل 3 حروف",
+    "EMAIL_INVALID": "يرجى إدخال بريد إلكتروني صالح",
+    "PASSWORD_REQUIRED": "كلمة المرور مطلوبة (6 أحرف على الأقل)",
+    "PASSWORD_MISMATCH": "كلمات المرور غير متطابقة"
+  },
+  "PRODUCTS": {
+    "PRODUCT1": "أثاث 1",
+    "PRODUCT2": "أثاث 2",
+    "PRODUCT3": "أثاث 3",
+    "PRODUCT4": "أثاث 4",
+    "PRODUCT5": "أثاث 5",
+    "PRODUCT6": "أثاث 6"
+  },
+  "SEARCH_MOVIE": {
+    "TITLE": "ادخل اسم الفيلم...",
+    "YEAR": "ادخل سنة الفيلم...",
+    "SHORT_PLOT": "ملخص قصير",
+    "FULL_PLOT": "ملخص كامل",
+    "SEARCH": "بحث"
+  },
+  "USERSLIST": {
+    "SUBMIT": "قائمه العملاء"
+  }
+}

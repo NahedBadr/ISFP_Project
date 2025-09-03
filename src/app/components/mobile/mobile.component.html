@@ -1,0 +1,147 @@
+<!-- <div class="products-container">
+  <button class="btn btn-primary mb-3" (click)="openModal()">+ Add Mobile</button>
+
+
+  <div class="modal" [class.show]="isModalOpen">
+    <div class="modal-content">
+      <h3>Add Mobile</h3>
+
+      <form [formGroup]="mobileForm" (ngSubmit)="onSubmit()">
+        <div>
+          <label>Name:</label>
+          <input type="text" formControlName="name" />
+        </div>
+
+        <div>
+          <label>Color:</label>
+          <input type="text" formControlName="color" />
+        </div>
+
+        <div>
+          <label>Capacity:</label>
+          <input type="number" formControlName="capacity" />
+        </div>
+
+        <div>
+          <label>Price:</label>
+          <input type="number" formControlName="price" />
+        </div>
+
+        <div>
+          <label>Generation:</label>
+          <input type="text" formControlName="generation" />
+        </div>
+
+        <div>
+          <label>Year:</label>
+          <input type="number" formControlName="year" />
+        </div>
+
+        <div class="actions">
+          <button type="submit" [disabled]="mobileForm.invalid" class="btn btn-success">
+            Save
+          </button>
+          <button type="button" (click)="closeModal()" class="btn btn-secondary">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <h2>Available Mobiles</h2>
+  <div class="cards">
+    <div class="card" *ngFor="let mobile of products">
+      <h3 class="data">{{ mobile.name }}</h3>
+
+      <ng-container *ngIf="mobile.data">
+        <div *ngFor="let entry of mobile.data | keyvalue">
+          <p>
+            <strong>{{ entry.key }}:</strong> {{ entry.value }}
+          </p>
+        </div>
+      </ng-container>
+
+      <ng-container *ngIf="!mobile.data">
+        <p>No details available</p>
+      </ng-container>
+
+      <div class="group">
+        <button class="btn btn-outline" (click)="openEditModal(mobile)">Edit</button>
+        <button class="btn btn-warning" (click)="deleteMobile(mobile.id)">Delete</button>
+      </div>
+    </div>
+  </div>
+</div> -->
+
+<div class="products-container">
+  <button class="btn btn-primary mb-3" (click)="openModal()">+ Add Mobile</button>
+
+  <!-- Popup Modal -->
+  <div class="modal" [class.show]="isModalOpen">
+    <div class="modal-content">
+      <h3 class="head">{{ isEditMode ? 'Edit Mobile' : 'Add Mobile' }}</h3>
+
+      <form [formGroup]="mobileForm" (ngSubmit)="onSubmit()">
+        <div>
+          <label>Name:</label>
+          <input type="text" formControlName="name" />
+        </div>
+        <div formGroupName="data">
+          <div>
+            <label>Color:</label>
+            <input type="text" formControlName="color" />
+          </div>
+
+          <div>
+            <label>Capacity:</label>
+            <input type="text" formControlName="capacity" />
+          </div>
+
+          <div>
+            <label>Price:</label>
+            <input type="text" formControlName="price" />
+          </div>
+
+          <div>
+            <label>Generation:</label>
+            <input type="text" formControlName="generation" />
+          </div>
+
+          <div>
+            <label>Year:</label>
+            <input type="text" formControlName="year" />
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn btn-success">Save</button>
+          <button type="button" (click)="closeModal()" class="btn btn-secondary">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <h2>Available Mobiles</h2>
+  <div class="cards">
+    <div class="card" *ngFor="let mobile of products">
+      <h3 class="data">{{ mobile.name }}</h3>
+
+      <ng-container *ngIf="mobile.data">
+        <div *ngFor="let entry of mobile.data | keyvalue">
+          <p>
+            <strong>{{ entry.key }}:</strong> {{ entry.value }}
+          </p>
+        </div>
+      </ng-container>
+
+      <ng-container *ngIf="!mobile.data">
+        <p>No details available</p>
+      </ng-container>
+
+      <div class="group">
+        <button class="btn btn-outline" (click)="openEditModal(mobile)">Edit</button>
+        <button class="btn btn-warning" (click)="deleteMobile(mobile.id)">Delete</button>
+      </div>
+    </div>
+  </div>
+</div>
