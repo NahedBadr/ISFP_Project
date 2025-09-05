@@ -21,72 +21,21 @@ app-root {
   margin: 0 auto;
   padding: 0 15px;
 }
-
-/*  */
-.container {
-  padding-inline-start: 1rem;
-  padding-inline-end: 1rem;
-}
-
-body.rtl .float-start {
-  float: right !important;
-}
-body.rtl .float-end {
-  float: left !important;
-}
-
-.text-start {
-  text-align: start;
-}
-.text-end {
-  text-align: end;
-}
-
-/* body[dir='ltr'] .sidebar {
-  right: -250px;
-  left: auto;
-}
-
-body[dir='ltr'] .sidebar.active {
-  right: 0;
-  left: auto;
-}
-
-body[dir='rtl'] .sidebar {
-  left: -250px;
-  right: auto;
-}
-
-body[dir='rtl'] .sidebar.active {
-  left: 0;
-  right: auto;
-}
-body[dir='ltr'] .sidebar,
-body[dir='ltr'] .sidebar-links {
-  text-align: left;
-}
-
-body[dir='rtl'] .sidebar,
-body[dir='rtl'] .sidebar-links {
+html[dir='rtl'] body {
+  direction: rtl;
   text-align: right;
-} */
-/* body.ltr {
-  direction: ltr;
 }
 
-body.ltr .navbar .d-flex {
+html[dir='rtl'] .navbar .container-fluid {
   flex-direction: row-reverse;
 }
 
-body.ltr .sidebar {
-  right: auto;
-  left: -250px;
+html[dir='rtl'] .nav-link {
+  margin-left: 0;
+  margin-right: 1rem;
 }
-
-body.ltr .sidebar.active {
-  left: 0;
+html[dir='rtl'] nav {
+  display: flex;
+  padding: 3px 12px;
+  flex-direction: row-reverse;
 }
-
-body.ltr .sidebar-links a {
-  text-align: right;
-} */

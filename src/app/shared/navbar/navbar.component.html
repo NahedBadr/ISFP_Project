@@ -117,12 +117,10 @@
       <span *ngIf="!isUserLogged">{{ 'NAV.WEBSITE' | translate }}</span>
     </a>
 
-    <nav>
-      <!-- <span>{{ 'WELCOME' | translate }}, Ali</span> -->
-
-      <button (click)="switchLanguage('en')">En</button>
-      <button (click)="switchLanguage('ar')">AR</button>
-    </nav>
+    <div class="lang-switch">
+      <button class="btn btn-outline-primary btn-sm me-2" (click)="switchLanguage('en')">En</button>
+      <button class="btn btn-outline-primary btn-sm" (click)="switchLanguage('ar')">AR</button>
+    </div>
 
     <div class="d-flex ms-auto align-items-center">
       <!-- <a class="nav-link me-3" *ngIf="!isUserLogged" routerLink="/login" routerLinkActive="active">

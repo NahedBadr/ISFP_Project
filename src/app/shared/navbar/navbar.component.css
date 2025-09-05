@@ -48,3 +48,28 @@
     width: 200px;
   }
 }
+
+/* button style */
+.lang-switch {
+  display: flex;
+  align-items: center;
+}
+
+.lang-switch .btn {
+  border-radius: 20px;
+  padding: 3px 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.lang-switch .btn:hover {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+.lang-switch .btn.active {
+  background-color: #0d6efd;
+  color: #fff;
+  border-color: #0d6efd;
+}

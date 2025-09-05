@@ -96,8 +96,9 @@ export class NavbarComponent implements OnInit {
     setTimeout(() => (this.currentLang = this.languageService.getCurrent()), 80);
   }
   switchLanguage(lang: string) {
-    this.languageService.setLanguage(lang);
-    this.currentLang = this.languageService.getCurrent();
+    this.translate.use(lang);
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.documentElement.lang = lang;
   }
 
   // switchLanguage(lang: string) {
